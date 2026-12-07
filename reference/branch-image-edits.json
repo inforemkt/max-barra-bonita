@@ -1,0 +1,18 @@
+{
+  "mode": "Built-in image_gen editing tool",
+  "date": "2026-11-11",
+  "edits": [
+    {
+      "source": "public/imagens/logo-360.webp",
+      "output": "public/imagens/logo-barra-bonita.png",
+      "transparent_background": true,
+      "prompt": "Edit the provided existing Drogarias Max logo image for a website branch-name correction. Change ONLY the small bottom label 'PEDRA DE GUARATIBA' to the exact text 'BARRA BONITA'. Keep the red and light-blue circular emblem, the stylized white 'max' lettering, the 'DROGARIAS' lettering, colors, outlines, proportions, placement and transparent background exactly as in the source. Do not redesign, improve, embellish or introduce any new shape. Keep the original wide 360:128 aspect ratio and full canvas framing. The new branch label must be white, uppercase, readable, on the same baseline and in the same lettering style as the previous branch label. Output only the edited logo with transparent background."
+    },
+    {
+      "source": "public/imagens/og-image.jpg",
+      "output": "public/imagens/og-barra-bonita.png",
+      "transparent_background": false,
+      "prompt": "Edit this existing 1200x630 Drogarias Max website social sharing card. Exact text correction only: replace the small branch name 'PEDRA DE GUARATIBA' under the logo with 'BARRA BONITA'; replace the large headline 'Entrega rápida em Guaratiba' with 'Entrega rápida em Barra Bonita'. Preserve every other piece of text exactly, including 'DROGARIAS', the stylized 'max', 'Peça pelo WhatsApp e receba em até 30 min' and 'WhatsApp (21) 98178-4875'. Keep the same blue background, red and light blue circular shapes, margins, typography, brand mark and composition. Preserve the wide 1200:630 aspect ratio. Fit the new headline on one line in the same area, reducing its size only as needed to avoid clipping. No new details, no redesign."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Drogaria Max Barra Bonita",
+  "short_name": "Max Barra Bonita",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0046a5",
+  "theme_color": "#0046a5",
+  "icons": [
+    {
+      "src": "/imagens/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/imagens/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

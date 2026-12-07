@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://drogariamaxdapedra.com.br/#site",
+      "url": "https://drogariamaxdapedra.com.br/",
+      "name": "Drogaria Max Barra Bonita",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://drogariamaxdapedra.com.br/#loja"
+      }
+    },
+    {
+      "@type": "Pharmacy",
+      "@id": "https://drogariamaxdapedra.com.br/#loja",
+      "name": "Drogaria Max Barra Bonita",
+      "alternateName": [
+        "Drogaria Max Barra Bonita",
+        "Drogarias Max Barra Bonita"
+      ],
+      "description": "Drogaria Max Barra Bonita na Av. das Américas, 19005, Absolutto Business Towers, Recreio (Rio de Janeiro), com entrega rápida em até 30 minutos pelo WhatsApp.",
+      "slogan": "Sua saúde, sua economia",
+      "url": "https://drogariamaxdapedra.com.br/",
+      "image": [
+        "https://drogariamaxdapedra.com.br/imagens/og-barra-bonita-whatsapp.png",
+        "https://drogariamaxdapedra.com.br/imagens/fachada-barra-bonita-whatsapp.png"
+      ],
+      "logo": "https://drogariamaxdapedra.com.br/imagens/icon-512.png",
+      "telephone": "+5521972101919",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+5521972101919",
+        "availableLanguage": "pt-BR"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. das Américas, 19005 — Absolutto Business Towers, Recreio",
+        "addressLocality": "Rio de Janeiro",
+        "addressRegion": "RJ",
+        "addressCountry": "BR"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Barra Bonita, Recreio, Rio de Janeiro"
+        }
+      ],
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Av.+das+Am%C3%A9ricas%2C+19005%2C+Absolutto+Business+Towers%2C+Recreio%2C+Rio+de+Janeiro%2C+RJ",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "08:00",
+          "closes": "23:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "08:00",
+          "closes": "22:00"
+        }
+      ],
+      "taxID": "41.625.128/0001-28"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drogariamaxdapedra.com.br/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Onde fica a Drogaria Max Barra Bonita?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ficamos na Av. das Américas, 19005, no Absolutto Business Towers, Recreio, Rio de Janeiro (RJ). Para chegar, use o botão “Abrir no Google Maps” nesta página."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual o horário de funcionamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "De segunda a sábado, das 8h às 23h. Aos domingos e feriados, das 8h às 22h."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo leva a entrega?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nosso compromisso é entregar em até 30 minutos. O tempo pode variar um pouco conforme o endereço e o movimento da loja. Chame no WhatsApp que a gente confirma na hora."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais regiões vocês atendem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Atendemos Barra Bonita, Recreio e regiões próximas. Mande seu endereço no WhatsApp e confirmamos se ele está na nossa área."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como faço meu pedido?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É simples: toque em “Pedir pelo WhatsApp”, diga o que você precisa e passe seu endereço. Se preferir, venha até a loja na Av. das Américas, 19005, no Absolutto Business Towers, Recreio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tem farmacêutico para tirar dúvidas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tem sim. Nossa equipe conta com farmacêutico para orientar você na escolha dos produtos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais as formas de pagamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pergunte no atendimento pelo WhatsApp e a gente te informa as opções disponíveis para o seu pedido."
+          }
+        }
+      ]
+    }
+  ]
+}

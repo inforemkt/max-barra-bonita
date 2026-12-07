@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-11",
+  "unit": "Drogaria Max Barra Bonita",
+  "streetAddress": "Av. das Américas, 19005 — Absolutto Business Towers, Recreio",
+  "build": "passed",
+  "typescript": "passed during next build",
+  "old_location_labels_removed": true,
+  "map_matches_structured_data": true,
+  "faq_visible_and_structured_data_match": true,
+  "manifest_updated": true,
+  "local_images_exist": true,
+  "source_photo_retained": true
+}

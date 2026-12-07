@@ -1,0 +1,17 @@
+{
+  "mode": "Built-in image_gen editing tool",
+  "date": "2026-11-11",
+  "phone": "(21) 97210-1919",
+  "edits": [
+    {
+      "source": "C:/Users/MKT 03/Documents/drogamax-barrabonita/public/imagens/fachada-barra-bonita.jpg",
+      "output": "public/imagens/fachada-barra-bonita-whatsapp.png",
+      "prompt": "Edit this exact supplied pharmacy storefront photo. Change ONLY the telephone number printed on the blue left-side storefront advertising panel from '21 98178-4875' to exactly '21 97210-1919'. Preserve the green WhatsApp icon, the white typography's size, weight, baseline, perspective, position and lighting. Leave all other pixels and content as close to the source as possible: Drogarias Max logos, every other written word, the building, family portrait, doors, displays, sidewalk, plants, nighttime colors, framing and perspective must remain unchanged. Do not add a number elsewhere, do not redraw or redesign anything, do not improve or reinterpret the photograph. Keep the same portrait 1086:1448 aspect ratio, no cropping. This is a precise text-only correction of one phone number."
+    },
+    {
+      "source": "C:/Users/MKT 03/Documents/drogamax-barrabonita/public/imagens/og-barra-bonita.png",
+      "output": "public/imagens/og-barra-bonita-whatsapp.png",
+      "prompt": "Edit this exact Drogarias Max Barra Bonita social sharing card. Change ONLY the bottom red pill's text from 'WhatsApp (21) 98178-4875' to exactly 'WhatsApp (21) 97210-1919'. Preserve all other content and design, including the Max logo, BARRA BONITA branch label, 'Entrega rápida em Barra Bonita', 'Peça pelo WhatsApp e receba em até 30 min', colors, shapes, margins, typography, font sizes, alignment, red pill size, background and the original wide aspect ratio. No redesign, no new elements, no cropping. The new number must be crisp and correctly spelled."
+    }
+  ]
+}

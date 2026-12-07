@@ -1,0 +1,100 @@
+[
+  {
+    "path": "favicon.ico",
+    "source": "https://drogariamaxdapedra.com.br/favicon.ico",
+    "bytes": 8137,
+    "sha256": "34916b49ec4b621bdfa0f87203170dc6cab3f13090497afecb3cd40b11d442f6",
+    "contentType": "image/x-icon"
+  },
+  {
+    "path": "fontes/nunito-400.woff2",
+    "source": "https://drogariamaxdapedra.com.br/fontes/nunito-400.woff2",
+    "bytes": 16316,
+    "sha256": "a5906e15ceb68f73d3b2c2076b4057c3f6ed401186d56283b45ce12944ca0735",
+    "contentType": "font/woff2"
+  },
+  {
+    "path": "fontes/nunito-700.woff2",
+    "source": "https://drogariamaxdapedra.com.br/fontes/nunito-700.woff2",
+    "bytes": 16228,
+    "sha256": "fa89300b9bbb3bd0f60d6991aa055965d98e2ccca27bf8688fe0c39cdc796846",
+    "contentType": "font/woff2"
+  },
+  {
+    "path": "fontes/nunito-800.woff2",
+    "source": "https://drogariamaxdapedra.com.br/fontes/nunito-800.woff2",
+    "bytes": 16520,
+    "sha256": "2363d3ed037283ebb961e8c4b4917e40a8bc8853cf9965cf1ea7b4daa1df630a",
+    "contentType": "font/woff2"
+  },
+  {
+    "path": "imagens/apple-touch-icon.png",
+    "source": "https://drogariamaxdapedra.com.br/imagens/apple-touch-icon.png",
+    "bytes": 26310,
+    "sha256": "f5e8044213092cc3bd2dc6673c87b5f0ec572a0f474f00af282118d9ed727d2d",
+    "contentType": "image/png"
+  },
+  {
+    "path": "imagens/fachada-480.webp",
+    "source": "https://drogariamaxdapedra.com.br/imagens/fachada-480.webp",
+    "bytes": 22488,
+    "sha256": "a026b0f6bb58256acdb508974c41a8b3c457a893bc9367f1494beb0df89a83e3",
+    "contentType": "image/webp"
+  },
+  {
+    "path": "imagens/fachada-960.webp",
+    "source": "https://drogariamaxdapedra.com.br/imagens/fachada-960.webp",
+    "bytes": 61266,
+    "sha256": "bf52fc76057f47fe48a9a6703524d1d86e7cdddb140c6442cb55b087cd2c553b",
+    "contentType": "image/webp"
+  },
+  {
+    "path": "imagens/fachada.webp",
+    "source": "https://drogariamaxdapedra.com.br/imagens/fachada.webp",
+    "bytes": 127218,
+    "sha256": "aa613d29bee2134dee9a1e2fd50e796d3b86f6157d7a94310bd8d1bfa968ebe4",
+    "contentType": "image/webp"
+  },
+  {
+    "path": "imagens/favicon-32.png",
+    "source": "https://drogariamaxdapedra.com.br/imagens/favicon-32.png",
+    "bytes": 2566,
+    "sha256": "b45d88b754cd0c5d96e83b9901c0b51f6c6518869412798661bb537665f569eb",
+    "contentType": "image/png"
+  },
+  {
+    "path": "imagens/icon-192.png",
+    "source": "https://drogariamaxdapedra.com.br/imagens/icon-192.png",
+    "bytes": 42540,
+    "sha256": "1598ee53a4bb462ebbe43d34a60ed6897b273d5c85c01c200f8facbbf741577d",
+    "contentType": "image/png"
+  },
+  {
+    "path": "imagens/icon-512.png",
+    "source": "https://drogariamaxdapedra.com.br/imagens/icon-512.png",
+    "bytes": 177199,
+    "sha256": "0f84e6d4abfdd5a7f6b5a6b11f5231395d5f6b3dcd8390d56673a84506ab0dca",
+    "contentType": "image/png"
+  },
+  {
+    "path": "imagens/logo-360.webp",
+    "source": "https://drogariamaxdapedra.com.br/imagens/logo-360.webp",
+    "bytes": 24112,
+    "sha256": "d79e382dbb873c312776aff64567514902200019b67247a98c06946b3aad9a82",
+    "contentType": "image/webp"
+  },
+  {
+    "path": "imagens/og-image.jpg",
+    "source": "https://drogariamaxdapedra.com.br/imagens/og-image.jpg",
+    "bytes": 64936,
+    "sha256": "d29024f3bf5a3afb5b4be1bef1527979c4f04f4a6d7f4596d973cb4b1457ccb0",
+    "contentType": "image/jpeg"
+  },
+  {
+    "path": "site.webmanifest",
+    "source": "https://drogariamaxdapedra.com.br/site.webmanifest",
+    "bytes": 426,
+    "sha256": "ec42f90952c05883a8b49995655c311fe3e0181420e2df2f73d32938df32a850",
+    "contentType": "application/manifest+json"
+  }
+]
