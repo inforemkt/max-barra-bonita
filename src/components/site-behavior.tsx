@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { googleAnalyticsId, whatsAppConversion } from "@/lib/google-tags";
 import {
   getOpeningStatus,
   type OpeningStatus as Status,
@@ -65,16 +66,25 @@ export function RevealAnimations() {
 export function WhatsAppClickTracking() {
   useEffect(() => {
     const track = (event: MouseEvent) => {
-      const link = (event.target as Element).closest?.(
-        'a[href^="https://wa.me/"]',
-      );
+      if (!(event.target instanceof Element)) return;
+      const link = event.target.closest<HTMLAnchorElement>("a[href]");
       if (!link) return;
+
+      const isStoreLink =
+        (link.origin === "https://wa.me" &&
+          /^\/5521972101919\/?$/.test(link.pathname)) ||
+        (link.origin === "https://api.whatsapp.com" &&
+          /^\/send\/?$/.test(link.pathname) &&
+          new URLSearchParams(link.search).get("phone") === "5521972101919");
+      if (!isStoreLink) return;
+
       const analytics = window as Window & {
         dataLayer?: unknown[];
         gtag?: (...args: unknown[]) => void;
       };
+      analytics.gtag?.("event", "conversion", whatsAppConversion);
       analytics.dataLayer?.push({ event: "whatsapp_click" });
-      analytics.gtag?.("event", "whatsapp_click");
+      analytics.gtag?.("event", "whatsapp_click", { send_to: googleAnalyticsId });
     };
     document.addEventListener("click", track);
     return () => document.removeEventListener("click", track);

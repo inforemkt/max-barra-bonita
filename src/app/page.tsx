@@ -2,7 +2,6 @@ import {
   CurrentYear,
   OpeningStatus,
   RevealAnimations,
-  WhatsAppClickTracking,
 } from "@/components/site-behavior";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import structuredData from "@/data/structured-data.json";
@@ -32,7 +31,6 @@ export default function Home() {
         }}
       />
       <RevealAnimations />
-      <WhatsAppClickTracking />
       <header>
         <div className="wrap">
           <a href="#topo" aria-label="Drogaria Max Barra Bonita, início">

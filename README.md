@@ -35,6 +35,14 @@ O CNPJ da unidade é **41.625.128/0001-28**, aplicado ao rodapé e aos dados est
 
 As versões exibidas da fachada e do cartão de compartilhamento são `public/imagens/fachada-barra-bonita-whatsapp.png` e `public/imagens/og-barra-bonita-whatsapp.png`, com o número corrigido usando a ferramenta integrada de edição de imagens. Os arquivos anteriores foram preservados. Os prompts completos e os caminhos estão em `reference/whatsapp-image-edits.json`.
 
+## Conversão de WhatsApp no Google Ads
+
+O layout global carrega `gtag.js` uma vez pelo ID `AW-18582808141`, associado ao contêiner `GTM-TXZ3NKX2`. Os identificadores ficam em `src/lib/google-tags.ts`. O evento `whatsapp_click` continua separado da conversão do Ads.
+
+O componente `WhatsAppClickTracking` acompanha links de `wa.me` e `api.whatsapp.com/send` para o número `5521972101919`. Cada clique envia `conversion` para `AW-18582808141/3eNtCNfjuswdEM3M_JxF`, com valor zero em BRL. A conversão mede o clique. O envio de uma mensagem ou a conclusão de um pedido acontece fora do site.
+
+Para validar no [Tag Assistant](https://tagassistant.google.com/), conecte o site e clique em um botão de pedido ou de oferta. Confira se aparece uma única conversão para esse destino e se os links de navegação e do mapa não geram conversões. Evite configurar um segundo disparo para a mesma ação no Tag Manager.
+
 ## Verificação
 
 Na cópia inicial, o build e a verificação TypeScript passaram. A comparação do HTML renderizado confirmou os textos, os elementos, os atributos e os 15 links do original. As 122 regras CSS originais, incluindo os breakpoints, foram comparadas à saída do Tailwind. Os 14 arquivos locais foram servidos com HTTP 200 e tiveram seus hashes conferidos. O selo de funcionamento foi comparado ao JavaScript original em 3.294 horários, incluindo limites de abertura, fechamento e feriados. Essas comparações registram a versão anterior à alteração da unidade e do endereço.

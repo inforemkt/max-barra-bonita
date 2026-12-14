@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
+import { WhatsAppClickTracking } from "@/components/site-behavior";
+import { googleAdsId, googleAnalyticsId } from "@/lib/google-tags";
 import "./globals.css";
 
 const origin = "https://max-barra-bonita.vercel.app/";
@@ -58,6 +59,17 @@ export default function RootLayout({
   return (
     <html lang="pt-BR">
       <head>
+        <script
+          async
+          src={`https://www.googletagmanager.com/gtag/js?id=${googleAdsId}`}
+        />
+        <script id="google-tag-init">{`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){window.dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', '${googleAdsId}');
+          gtag('config', '${googleAnalyticsId}');
+        `}</script>
         <link
           rel="preload"
           as="font"
@@ -81,20 +93,7 @@ export default function RootLayout({
       </head>
       <body>
         {children}
-        <Script id="original-google-tag-init" strategy="afterInteractive">{`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-5Q22VW8Q41');
-        `}</Script>
-        <Script
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-5HGRFR5K"
-          strategy="afterInteractive"
-        />
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-5Q22VW8Q41"
-          strategy="afterInteractive"
-        />
+        <WhatsAppClickTracking />
       </body>
     </html>
   );
