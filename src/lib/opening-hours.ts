@@ -3,7 +3,7 @@ export type OpeningStatus = {
   text: string;
 };
 
-// Same calendar, opening times and Brasília timezone used by the original site.
+// Mon–Fri 7h–23h; Saturdays, Sundays and holidays 8h–22h (Brasília time).
 const holidays = new Set([
   "1/1",
   "20/1",
@@ -36,6 +36,18 @@ function easterSunday(year: number): number {
   return Date.UTC(year, month - 1, day);
 }
 
+function hoursFor(date: Date): { opensAt: number; closesAt: number } {
+  const year = date.getUTCFullYear();
+  const goodFriday = easterSunday(year) - 2 * 864e5;
+  const isHoliday =
+    holidays.has(`${date.getUTCDate()}/${date.getUTCMonth() + 1}`) ||
+    date.getTime() === goodFriday;
+  const weekday = date.getUTCDay();
+  return weekday === 0 || weekday === 6 || isHoliday
+    ? { opensAt: 8, closesAt: 22 }
+    : { opensAt: 7, closesAt: 23 };
+}
+
 export function getOpeningStatus(now: Date): OpeningStatus {
   const formatter = new Intl.DateTimeFormat("en-US", {
     timeZone: "America/Sao_Paulo",
@@ -54,19 +66,19 @@ export function getOpeningStatus(now: Date): OpeningStatus {
   const day = Number(parts.day);
   const hour = Number(parts.hour) % 24;
   const minute = Number(parts.minute);
-  const weekday = new Date(Date.UTC(year, month - 1, day)).getUTCDay();
-  const goodFriday = new Date(easterSunday(year) - 2 * 864e5);
-  const isHoliday =
-    holidays.has(`${day}/${month}`) ||
-    (goodFriday.getUTCMonth() + 1 === month && goodFriday.getUTCDate() === day);
-  const closesAt = weekday === 0 || isHoliday ? 22 : 23;
+  const today = Date.UTC(year, month - 1, day);
+  const { opensAt, closesAt } = hoursFor(new Date(today));
   const minutes = hour * 60 + minute;
-  const isOpen = minutes >= 480 && minutes < closesAt * 60;
+  const isOpen = minutes >= opensAt * 60 && minutes < closesAt * 60;
 
-  return {
-    isOpen,
-    text: isOpen
-      ? `Aberto agora · até às ${closesAt}h`
-      : "Fechado agora · abre às 8h",
-  };
+  if (isOpen) {
+    return { isOpen, text: `Aberto agora · até às ${closesAt}h` };
+  }
+
+  // Before opening, the next opening is today; after closing, it is tomorrow.
+  const nextOpensAt =
+    minutes < opensAt * 60
+      ? opensAt
+      : hoursFor(new Date(today + 864e5)).opensAt;
+  return { isOpen, text: `Fechado agora · abre às ${nextOpensAt}h` };
 }

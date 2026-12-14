@@ -2,9 +2,25 @@ import {
   CurrentYear,
   OpeningStatus,
   RevealAnimations,
+  WhatsAppClickTracking,
 } from "@/components/site-behavior";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import structuredData from "@/data/structured-data.json";
+
+function OfferLink() {
+  const message =
+    "Olá! Gostaria de saber se vocês cobrem uma oferta da concorrência no Barra Bonita.";
+  return (
+    <a
+      className="inline-block"
+      href={`https://wa.me/5521972101919?text=${encodeURIComponent(message)}`}
+      target="_blank"
+      rel="noopener"
+    >
+      Envie a oferta pelo WhatsApp
+    </a>
+  );
+}
 
 export default function Home() {
   return (
@@ -16,6 +32,7 @@ export default function Home() {
         }}
       />
       <RevealAnimations />
+      <WhatsAppClickTracking />
       <header>
         <div className="wrap">
           <a href="#topo" aria-label="Drogaria Max Barra Bonita, início">
@@ -46,18 +63,20 @@ export default function Home() {
       </header>
 
       <main id="topo">
+        <p className="aviso">
+          🎉 Inauguração 17/12 · Morador do Barra Bonita e arredores tem 10% de
+          desconto e entrega grátis, sem taxa.
+        </p>
         <div className="hero">
           <div className="wrap">
             <div>
               <OpeningStatus />
               <h1>
-                Drogaria e farmácia em Barra Bonita com entrega em{" "}
-                <em>até 30 minutos</em>
+                Farmácia com entrega em <em>até 30 minutos</em> no Barra Bonita
               </h1>
               <p className="sub">
-                Peça pelo WhatsApp na Drogaria Max Barra Bonita, a farmácia do
-                bairro com delivery rápido: vitaminas, higiene, beleza e muito
-                mais, com atendimento de quem cuida de você.
+                Na Drogaria Max Barra Bonita, você encontra vitaminas, produtos
+                de higiene, beleza e muito mais. Peça pelo WhatsApp.
               </p>
               <div className="acoes">
                 <a
@@ -74,7 +93,8 @@ export default function Home() {
                 </a>
               </div>
               <p className="micro">
-                Entrega em até 30 min · Atendimento rápido · Preço competitivo
+                <strong>Cobrimos ofertas da concorrência</strong> para moradores
+                do Barra Bonita. <OfferLink /> para a gente conferir.
               </p>
             </div>
             <div className="foto">
@@ -92,11 +112,11 @@ export default function Home() {
         <div className="wrap">
           <div className="faixa">
             <div>
-              <b>Horário</b>
-              <span>Seg a sáb: 8h às 23h</span>
+              <b>Segunda a sexta</b>
+              <span>7h às 23h</span>
             </div>
             <div>
-              <b>Domingos e feriados</b>
+              <b>Sáb, dom e feriados</b>
               <span>8h às 22h</span>
             </div>
             <div>
@@ -318,8 +338,8 @@ export default function Home() {
                 <i>3</i>
                 <h3>Receba em casa</h3>
                 <p>
-                  Nosso compromisso é entregar em até 30 minutos, com comodidade
-                  e segurança.
+                  No Barra Bonita, entregamos em até 30 minutos. Para outros
+                  endereços, consulte o prazo pelo WhatsApp.
                 </p>
               </li>
             </ol>
@@ -350,11 +370,8 @@ export default function Home() {
                   30<small>min</small>
                 </span>
                 <div>
-                  <h3>Entrega rápida</h3>
-                  <p>
-                    Você pede pelo WhatsApp e recebe em até 30 minutos, sem sair
-                    de casa.
-                  </p>
+                  <h3>Entrega no Barra Bonita</h3>
+                  <p>Peça pelo WhatsApp e receba em até 30 minutos.</p>
                 </div>
               </li>
               <li className="card por reveal">
@@ -373,21 +390,22 @@ export default function Home() {
                   R$<small></small>
                 </span>
                 <div>
-                  <h3>Sua saúde, sua economia</h3>
+                  <h3>Cobrimos a concorrência</h3>
                   <p>
-                    Preços competitivos e atendimento humanizado de verdade.
+                    Mora no Barra Bonita? Envie a oferta pelo WhatsApp para
+                    consultar as condições.
                   </p>
                 </div>
               </li>
               <li className="card por reveal">
                 <span className="por-num">
-                  8h<small>–23h</small>
+                  7h<small>–23h</small>
                 </span>
                 <div>
                   <h3>Aberto até tarde</h3>
                   <p>
-                    De segunda a sábado até as 23h. Domingos e feriados até as
-                    22h.
+                    De segunda a sexta até as 23h. Sábados, domingos e feriados
+                    até as 22h.
                   </p>
                 </div>
               </li>
@@ -403,9 +421,9 @@ export default function Home() {
               <p>
                 A Drogaria Max Barra Bonita fica na Av. das Américas, 19005, no
                 Absolutto Business Towers, Recreio, Rio de Janeiro. Abrimos de
-                segunda a sábado, das 8h às 23h, e aos domingos e feriados, das
-                8h às 22h. Peça pelo WhatsApp (21) 97210-1919 e receba em até 30
-                minutos.
+                segunda a sexta, das 7h às 23h, e aos sábados, domingos e
+                feriados, das 8h às 22h. Para pedidos, chame no WhatsApp (21)
+                97210-1919.
               </p>
             </div>
             <div className="grid c2">
@@ -420,7 +438,9 @@ export default function Home() {
                 </p>
                 <h3>Horário de funcionamento</h3>
                 <p>
-                  Segunda a sábado: 8h às 23h
+                  Segunda a sexta: 7h às 23h
+                  <br />
+                  Sábado: 8h às 22h
                   <br />
                   Domingos e feriados: 8h às 22h
                 </p>
@@ -468,16 +488,31 @@ export default function Home() {
             <details className="reveal">
               <summary>Qual o horário de funcionamento?</summary>
               <p>
-                De segunda a sábado, das 8h às 23h. Aos domingos e feriados, das
-                8h às 22h.
+                De segunda a sexta, das 7h às 23h. Aos sábados, domingos e
+                feriados, das 8h às 22h.
+              </p>
+            </details>
+            <details className="reveal">
+              <summary>Morador do bairro tem desconto?</summary>
+              <p>
+                Tem. Moradores do Barra Bonita e arredores têm 10% de desconto e
+                entrega grátis, sem taxa de entrega. Chame no WhatsApp (21)
+                97210-1919 e informe seu endereço.
+              </p>
+            </details>
+            <details className="reveal">
+              <summary>Vocês cobrem ofertas da concorrência?</summary>
+              <p>
+                Sim, para moradores do Barra Bonita. <OfferLink /> para a equipe
+                conferir se ela atende às condições de cobertura.
               </p>
             </details>
             <details className="reveal">
               <summary>Quanto tempo leva a entrega?</summary>
               <p>
-                Nosso compromisso é entregar em até 30 minutos. O tempo pode
-                variar um pouco conforme o endereço e o movimento da loja. Chame
-                no WhatsApp que a gente confirma na hora.
+                No Barra Bonita, entregamos em até 30 minutos. Para outras
+                regiões, envie seu endereço pelo WhatsApp para consultar a
+                disponibilidade e o prazo.
               </p>
             </details>
             <details className="reveal">

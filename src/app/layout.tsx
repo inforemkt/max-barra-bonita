@@ -2,16 +2,16 @@ import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import "./globals.css";
 
-const origin = "https://drogariamaxdapedra.com.br/";
-const title = "Drogaria Max Barra Bonita | Farmácia com Entrega em 30 min";
+const origin = "https://max-barra-bonita.vercel.app/";
+const title = "Drogaria Max Barra Bonita | Entrega em até 30 min no bairro";
 const socialDescription =
-  "Peça pelo WhatsApp e receba em até 30 minutos em Barra Bonita, Recreio. Vitaminas, beleza, higiene e produtos naturais, com atendimento de quem cuida de você.";
+  "No Barra Bonita, entregamos em até 30 minutos e cobrimos ofertas da concorrência para moradores. Consulte as condições pelo WhatsApp (21) 97210-1919.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(origin),
   title,
   description:
-    "Drogaria Max Barra Bonita na Av. das Américas, 19005, Absolutto Business Towers, Recreio (RJ). Delivery em até 30 min. WhatsApp (21) 97210-1919.",
+    "Drogaria Max na Av. das Américas, 19005, Absolutto Business Towers, Recreio (RJ). Entrega em até 30 minutos no Barra Bonita. WhatsApp (21) 97210-1919.",
   alternates: {
     canonical: origin,
     languages: { "pt-BR": origin },

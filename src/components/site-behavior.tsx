@@ -24,7 +24,7 @@ export function OpeningStatus() {
       role="status"
     >
       <i className="dot" aria-hidden="true" />
-      <b id="st">{status?.text ?? "Aberto de seg a sáb até 23h"}</b>
+      <b id="st">{status?.text ?? "Aberto de seg a sex até 23h"}</b>
     </span>
   );
 }
@@ -57,6 +57,27 @@ export function RevealAnimations() {
 
     elements.forEach((element) => observer.observe(element));
     return () => observer.disconnect();
+  }, []);
+
+  return null;
+}
+
+export function WhatsAppClickTracking() {
+  useEffect(() => {
+    const track = (event: MouseEvent) => {
+      const link = (event.target as Element).closest?.(
+        'a[href^="https://wa.me/"]',
+      );
+      if (!link) return;
+      const analytics = window as Window & {
+        dataLayer?: unknown[];
+        gtag?: (...args: unknown[]) => void;
+      };
+      analytics.dataLayer?.push({ event: "whatsapp_click" });
+      analytics.gtag?.("event", "whatsapp_click");
+    };
+    document.addEventListener("click", track);
+    return () => document.removeEventListener("click", track);
   }, []);
 
   return null;

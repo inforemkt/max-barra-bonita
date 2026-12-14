@@ -3,30 +3,30 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://drogariamaxdapedra.com.br/#site",
-      "url": "https://drogariamaxdapedra.com.br/",
+      "@id": "https://max-barra-bonita.vercel.app/#site",
+      "url": "https://max-barra-bonita.vercel.app/",
       "name": "Drogaria Max Barra Bonita",
       "inLanguage": "pt-BR",
       "publisher": {
-        "@id": "https://drogariamaxdapedra.com.br/#loja"
+        "@id": "https://max-barra-bonita.vercel.app/#loja"
       }
     },
     {
       "@type": "Pharmacy",
-      "@id": "https://drogariamaxdapedra.com.br/#loja",
+      "@id": "https://max-barra-bonita.vercel.app/#loja",
       "name": "Drogaria Max Barra Bonita",
       "alternateName": [
         "Drogaria Max Barra Bonita",
         "Drogarias Max Barra Bonita"
       ],
-      "description": "Drogaria Max Barra Bonita na Av. das Américas, 19005, Absolutto Business Towers, Recreio (Rio de Janeiro), com entrega rápida em até 30 minutos pelo WhatsApp.",
+      "description": "Drogaria Max Barra Bonita na Av. das Américas, 19005, Absolutto Business Towers, Recreio (Rio de Janeiro). Entrega em até 30 minutos no Barra Bonita. Pedidos pelo WhatsApp.",
       "slogan": "Sua saúde, sua economia",
-      "url": "https://drogariamaxdapedra.com.br/",
+      "url": "https://max-barra-bonita.vercel.app/",
       "image": [
-        "https://drogariamaxdapedra.com.br/imagens/og-barra-bonita-whatsapp.png",
-        "https://drogariamaxdapedra.com.br/imagens/fachada-barra-bonita-whatsapp.png"
+        "https://max-barra-bonita.vercel.app/imagens/og-barra-bonita-whatsapp.png",
+        "https://max-barra-bonita.vercel.app/imagens/fachada-barra-bonita-whatsapp.png"
       ],
-      "logo": "https://drogariamaxdapedra.com.br/imagens/icon-512.png",
+      "logo": "https://max-barra-bonita.vercel.app/imagens/icon-512.png",
       "telephone": "+5521972101919",
       "contactPoint": {
         "@type": "ContactPoint",
@@ -56,15 +56,14 @@
             "Tuesday",
             "Wednesday",
             "Thursday",
-            "Friday",
-            "Saturday"
+            "Friday"
           ],
-          "opens": "08:00",
+          "opens": "07:00",
           "closes": "23:00"
         },
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Sunday",
+          "dayOfWeek": ["Saturday", "Sunday"],
           "opens": "08:00",
           "closes": "22:00"
         }
@@ -73,7 +72,7 @@
     },
     {
       "@type": "FAQPage",
-      "@id": "https://drogariamaxdapedra.com.br/#faq",
+      "@id": "https://max-barra-bonita.vercel.app/#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -88,7 +87,23 @@
           "name": "Qual o horário de funcionamento?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "De segunda a sábado, das 8h às 23h. Aos domingos e feriados, das 8h às 22h."
+            "text": "De segunda a sexta, das 7h às 23h. Aos sábados, domingos e feriados, das 8h às 22h."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Morador do bairro tem desconto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tem. Moradores do Barra Bonita e arredores têm 10% de desconto e entrega grátis, sem taxa de entrega. Chame no WhatsApp (21) 97210-1919 e informe seu endereço."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês cobrem ofertas da concorrência?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, para moradores do Barra Bonita. Envie a oferta pelo WhatsApp para a equipe conferir se ela atende às condições de cobertura."
           }
         },
         {
@@ -96,7 +111,7 @@
           "name": "Quanto tempo leva a entrega?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nosso compromisso é entregar em até 30 minutos. O tempo pode variar um pouco conforme o endereço e o movimento da loja. Chame no WhatsApp que a gente confirma na hora."
+            "text": "No Barra Bonita, entregamos em até 30 minutos. Para outras regiões, envie seu endereço pelo WhatsApp para consultar a disponibilidade e o prazo."
           }
         },
         {
