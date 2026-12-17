@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://max-barra-bonita.vercel.app/sitemap.xml
